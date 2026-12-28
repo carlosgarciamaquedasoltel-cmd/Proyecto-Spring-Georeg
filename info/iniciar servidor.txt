@@ -1,0 +1,8 @@
+Comando:
+_______________________
+mvn spring-boot:run
+_______________________
+
+
+Por defecto se abre en http://localhost:8080
+

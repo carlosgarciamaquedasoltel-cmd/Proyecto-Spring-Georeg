@@ -1,0 +1,18 @@
+Comando:
+_______________________
+mvn clean compile
+_______________________
+
+
+
+
+Se generará un archivo .jar dentro de la carpeta target.
+
+
+
+
+
+Para ejecutarlo:
+_______________________
+java -jar target/gestion-tareas-0.0.1-SNAPSHOT.jar
+_______________________
